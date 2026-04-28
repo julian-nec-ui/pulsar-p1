@@ -74,7 +74,7 @@ export default function Index() {
                 }
               />
             </View>
-            <ListHeading title="All subscriptions" />
+            <ListHeading title="All Subscriptions" />
           </>
         )}
         data={HOME_SUBSCRIPTIONS}
