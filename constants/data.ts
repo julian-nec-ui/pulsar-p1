@@ -56,8 +56,8 @@ export const HOME_SUBSCRIPTIONS: Subscription[] = [
         price: 77.49,
         currency: "USD",
         billing: "Monthly",
-        renewalDate: "2026-03-20T10:00:00.000Z",
-        color: "#f5c542",
+        renewalDate: "2026-06-20T10:00:00.000Z",
+        color: "#A2EED7",
     },
     {
         id: "github-pro",

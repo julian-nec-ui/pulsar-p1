@@ -16,6 +16,8 @@ import plus from "@/assets/icons/plus.png";
 import setting from "@/assets/icons/setting.png";
 import spotify from "@/assets/icons/spotify.png";
 import wallet from "@/assets/icons/wallet.png";
+import plusmetallicround from "@/assets/icons/plusmetallicround.png";
+import plusorange1 from "@/assets/icons/plusorange1.png";
 
 export const icons = {
     home,
@@ -36,6 +38,8 @@ export const icons = {
     github,
     claude,
     canva,
+    plusmetallicround,
+    plusorange1
 } as const;
 
 export type IconKey = keyof typeof icons;

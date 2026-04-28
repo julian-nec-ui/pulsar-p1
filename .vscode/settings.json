@@ -13,5 +13,6 @@
     "tab.inactiveForeground": "#bcdce9",
     "tab.unfocusedActiveForeground": "#FFA500",
     "tab.unfocusedInactiveForeground": "#91c8e2"
-  }
+  },
+  "git.decorations.enabled": false
 }

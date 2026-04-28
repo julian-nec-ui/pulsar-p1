@@ -18,7 +18,7 @@ export default function App() {
 
   useEffect(() => {
     if(fontsLoaded){
-      SplashScreen.hideAsync()
+      SplashScreen.hideAsync();
     }
   }, [fontsLoaded]);
 

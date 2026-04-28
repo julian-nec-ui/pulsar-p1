@@ -5,9 +5,9 @@
 @import "nativewind/theme";
 
 @theme {
-    --color-background: #fff9e3;
-    --color-foreground: #081126;
-    --color-card: #fff8e7;
+    --color-background: #DDF7FC;
+    --color-foreground: #070F20;
+    --color-card: #CAEEEF;
     --color-muted: #f6eecf;
     --color-muted-foreground: rgba(0, 0, 0, 0.6);
     --color-primary: #081126;
@@ -15,7 +15,7 @@
     --color-border: rgba(0, 0, 0, 0.1);
     --color-success: #16a34a;
     --color-destructive: #dc2626;
-    --color-subscription: #8fd1bd;
+    --color-subscription: #90FADA;
 
     --spacing-0: 0px;
     --spacing-1: 4px;
@@ -55,7 +55,7 @@
     }
 
     .tabs-active {
-        @apply bg-accent;
+        @apply bg-[#53899e];
     }
 
     .tabs-glyph {
@@ -71,7 +71,7 @@
     }
 
     .home-avatar {
-        @apply size-16 rounded-full;
+        @apply size-15.5 rounded-full;
     }
 
     .home-user-name {
@@ -79,15 +79,15 @@
     }
 
     .home-add-icon {
-        @apply size-12;
+        @apply size-11;
     }
 
     .home-balance-card {
-        @apply my-2.5 min-h-50 justify-between gap-5 rounded-bl-4xl rounded-tr-4xl bg-accent p-6;
+        @apply my-2.5 min-h-50 justify-between gap-5 rounded-tl-sm rounded-bl-3xl rounded-br-3xl rounded-tr-3xl bg-[#004D71] p-6;
     }
 
     .home-balance-label {
-        @apply text-xl font-sans-semibold text-white/80;
+        @apply text-2xl font-sans-semibold text-[#ffffff];
     }
 
     .home-balance-row {
@@ -95,11 +95,11 @@
     }
 
     .home-balance-amount {
-        @apply text-4xl font-sans-extrabold text-white;
+        @apply text-4xl font-sans-extrabold text-[#ffffff];
     }
 
     .home-balance-date {
-        @apply text-xl font-sans-medium text-white;
+        @apply text-xl font-sans-medium text-[#ffffff];
     }
 
     .list-head {
@@ -119,7 +119,7 @@
     }
 
     .upcoming-card {
-        @apply mr-4 w-44 rounded-2xl border border-black/10 bg-background p-4;
+        @apply mr-4 w-44 rounded-2xl bg-[#acdfe1] p-4;
     }
 
     .upcoming-row {
@@ -127,7 +127,7 @@
     }
 
     .upcoming-icon {
-        @apply size-14;
+        @apply size-12;
     }
 
     .upcoming-price {
@@ -143,11 +143,11 @@
     }
 
     .sub-card {
-        @apply rounded-2xl border border-border p-4;
+        @apply rounded-2xl p-4 bg-card;
     }
 
     .sub-card-expanded {
-        @apply bg-subscription;
+        @apply bg-card;
     }
 
     .sub-head {
@@ -159,7 +159,7 @@
     }
 
     .sub-icon {
-        @apply size-16 rounded-lg;
+        @apply size-13 rounded-lg;
     }
 
     .sub-copy {
@@ -223,7 +223,7 @@
     }
 
     .home-empty-state {
-        @apply py-4 text-sm font-sans-medium text-black/60;
+        @apply py-4 text-lg font-sans-medium text-black/60;
     }
 
     .auth-safe-area {
